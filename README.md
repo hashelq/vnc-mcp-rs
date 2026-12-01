@@ -18,7 +18,7 @@ Built on [vnc-rs](https://docs.rs/vnc-rs) (protocol) + [rmcp](https://github.com
 | `status` | host, image size, update counter, held mouse buttons |
 | `disconnect` | closes the session |
 
-`lit_shot` / `lit_mouse` only exist when the [`lit`](https://crates.io/crates/lit) CLI is on `PATH`
+`lit_shot` / `lit_mouse` only exist when the [`lit`](https://github.com/run-llama/liteparse) CLI is on `PATH`
 (checkable with `lit --version`); the server probes it at startup and hides both tools otherwise, so
 nothing dangles. They are the cheap way to work: one scan is ~1.4 s and costs text instead of a
 screenshot, and the labels it returns are directly clickable, so a model can loop
